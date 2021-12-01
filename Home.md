@@ -6,4 +6,5 @@ Cheers Soulimane. <3
 
 PS. the module is compatible with the odoo 12 version.
 
-<img src="https://github.com/skmn1/Course-management/blob/master/static/description/icon.png" width="250" height="250">
+<img src="https://github.com/skmn1/Course-management/blob/master/static/description/icon.png" width="250" height="250"> <br/>
+
