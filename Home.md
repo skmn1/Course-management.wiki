@@ -1,5 +1,10 @@
 Odoo fully fledged application that allows training centers to manage their courses. The module is still under development. However, the current version contains almost every needed concept. I invite you to download the module and test it. I will be glad to receive your feedback.
 
+![app](https://github.com/skmn1/Course-management/blob/master/static/description/app.PNG)<be/>
+
+![lecturer-sshot](https://github.com/skmn1/Course-management/blob/master/static/description/lecturer.PNG)<br/>
+
+![meta-model](https://github.com/skmn1/Course-management/blob/master/static/description/course-manager-model.PNG)<br/>
 More functionalities are planned. Stay tuned.
 
 Cheers Soulimane. <3
